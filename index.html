@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SurveyorAsst</title>
+<style>
+:root{--ink:#0f172a;--soft:#475569;--bg:#f1f5f9;--card:#fff;--line:#e2e8f0;--blue:#1e3a8a}
+@media (prefers-color-scheme:dark){:root{--ink:#f1f5f9;--soft:#cbd5e1;--bg:#0b1120;--card:#1e293b;--line:#334155;--blue:#93c5fd}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,"Noto Sans Kannada",sans-serif;overflow-wrap:break-word}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 18px 14px;margin:16px 0}
+h1{font-size:1.6rem;margin:12px 0 0}h2{font-size:1.3rem;line-height:1.35}h3{font-size:1.08rem;margin:1.4em 0 .3em}
+p{margin:.5em 0}ul{padding-left:1.2em;margin:.5em 0}li{margin:.4em 0}
+a{color:var(--blue)}nav a{display:inline-block;padding:10px 14px 10px 0}
+.soft{color:var(--soft)}
+.button{display:block;text-align:center;background:#1e3a8a;color:#fff;text-decoration:none;font-weight:700;border-radius:12px;padding:14px;margin:14px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>SurveyorAsst</h1>
+<p class="soft">ಆವೃತ್ತಿ 2.0 · Version 2.0</p>
+<section>
+<h2>SurveyorAsst ಬಗ್ಗೆ</h2>
+<p>ಭೂಮಾಪಕರ ಸಮುದಾಯಕ್ಕಾಗಿ ಮಾಡಿದ ಉಚಿತ ಆ್ಯಪ್. ಇದು ಸಾರ್ವಜನಿಕ ಬಳಕೆಗೆ ಅಲ್ಲ. ವಿಸ್ತೀರ್ಣ ಮತ್ತು ಅಳತೆ ಲೆಕ್ಕ, ನಕ್ಷೆ, ಕಾಯ್ದೆ, ಸುತ್ತೋಲೆ ಮತ್ತು ಫಾರ್ಮ್ಯಾಟ್‌ಗಳು ಒಂದೇ ಕಡೆ ಸಿಗುತ್ತವೆ. ಜಾಹೀರಾತು ಇಲ್ಲ, ಹಣ ಕೊಡಬೇಕಿಲ್ಲ.</p>
+<p>ಇದು ಯಾವುದೇ ಸರ್ಕಾರ ಅಥವಾ ಸರ್ಕಾರಿ ಇಲಾಖೆಯ ಆ್ಯಪ್ ಅಲ್ಲ. ಅಧಿಕೃತ ಕೆಲಸಕ್ಕೆ ಮೊದಲು ಮೂಲ ದಾಖಲೆ ಪರಿಶೀಲಿಸಿ.</p>
+</section>
+<section lang="en">
+<h2>About SurveyorAsst</h2>
+<p>A free app made for the land surveyors' community. It is not meant for the general public. It brings area and measurement calculators, maps, acts, circulars and formats together in one place. There are no advertisements and nothing to pay.</p>
+<p>It is not an app of any government or government department. Check the original records before any official work.</p>
+</section>
+<a class="button" id="download" href="#download">Android ಆ್ಯಪ್ download ಮಾಡಿ · Download the Android app</a>
+<p><a href="privacy.html">ಗೌಪ್ಯತಾ ನೀತಿ · Privacy policy</a></p>
+<p>ಸಂಪರ್ಕ · Contact: <a href="mailto:surveyorasst@gmail.com">surveyorasst@gmail.com</a></p>
+<script>
+// The page's own address (name.github.io/repository) gives the download address.
+const owner = location.hostname.split('.')[0];
+const repo = location.pathname.split('/')[1];
+document.getElementById('download').href =
+  `https://github.com/${owner}/${repo}/releases/latest/download/SurveyorAsst.apk`;
+</script>
+</main>
+</body>
+</html>

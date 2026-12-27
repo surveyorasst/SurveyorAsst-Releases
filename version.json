@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "buildNumber": 2,
+  "forceUpdate": false,
+  "notes": "• ಹೊಸ ಆವೃತ್ತಿ 2.0\n• ಸ್ವಂತ email ನಿಂದ ನೋಂದಣಿ ಮತ್ತು login\n• Acre.Gunta ಲೆಕ್ಕ ಮತ್ತು ನಕ್ಷೆಯ ಅಳತೆ ತಿದ್ದುಪಡಿಗಳು\n• ಡೇಟಾ ಉಳಿಸುವಿಕೆ ಮತ್ತು GPS ಸುಧಾರಣೆ",
+  "downloadUrl": "https://github.com/surveyorasst/SurveyorAsst-Releases/releases/latest/download/SurveyorAsst.apk"
+}
