@@ -1,0 +1,397 @@
+{
+  "Mojini": {
+    "enTitle": "Mojini Portals",
+    "knTitle": "ಮೋಜಿನಿ ಪೋರ್ಟಲ್‌ಗಳು",
+    "items": [
+      {
+        "title": "Mojini Home",
+        "sub": "ಮೋಜಿನಿ ಮುಖ್ಯ ಪುಟ",
+        "url": "https://bhoomojini.karnataka.gov.in/"
+      },
+      {
+        "title": "Niveshana & Sainika Samman Yojana",
+        "sub": "ನಿವೇಶನ ಯೋಜನೆ & ಸೈನಿಕ ಸಮ್ಮಾನ್ ಯೋಜನೆ (SSLR-11036/276/2026)",
+        "url": "https://rdservices.karnataka.gov.in/service160/"
+      },
+      {
+        "title": "Mojini V2 Login",
+        "sub": "ಮೋಜಿನಿ V2 ಲಾಗಿನ್",
+        "url": "https://bhoomojini.karnataka.gov.in/mojini_belgaum"
+      },
+      {
+        "title": "ADLR",
+        "sub": "ಭೂದಾಖಲೆಗಳ ಸಹಾಯಕ ನಿರ್ದೇಶಕರು",
+        "url": "https://bhoomojini.karnataka.gov.in/MOJINI/ADLR"
+      },
+      {
+        "title": "ADLR (Issue of Survey Documents)",
+        "sub": "ಸರ್ವೆ ದಾಖಲೆ ವಿತರಣೆ (ADLR)",
+        "url": "https://bhoomojini.karnataka.gov.in/service10"
+      },
+      {
+        "title": "DDLR",
+        "sub": "ಭೂದಾಖಲೆಗಳ ಉಪ ನಿರ್ದೇಶಕರು",
+        "url": "https://bhoomojini.karnataka.gov.in/MOJINI/DDLR"
+      },
+      {
+        "title": "LSR (Licensed Surveyor)",
+        "sub": "ಪರವಾನಗಿ ಭೂಮಾಪಕರ ಲಾಗಿನ್",
+        "url": "https://bhoomojini.karnataka.gov.in/MOJINI/LSR"
+      },
+      {
+        "title": "GSR (Govt Surveyor)",
+        "sub": "ಸರ್ಕಾರಿ ಭೂಮಾಪಕರ ಲಾಗಿನ್",
+        "url": "https://bhoomojini.karnataka.gov.in/MOJINI/GSR"
+      },
+      {
+        "title": "Supervisor",
+        "sub": "ಪರ್ಯಾವೇಕ್ಷಕರ ಲಾಗಿನ್",
+        "url": "https://bhoomojini.karnataka.gov.in/mojini/supervisor"
+      },
+      {
+        "title": "Supervisor (Issue of Survey Documents)",
+        "sub": "ಸರ್ವೆ ದಾಖಲೆ ವಿತರಣೆ (Supervisor)",
+        "url": "https://clws.karnataka.gov.in/service9"
+      },
+      {
+        "title": "SHR",
+        "sub": "ಶಿರಸ್ತೇದಾರ್ ಲಾಗಿನ್",
+        "url": "https://bhoomojini.karnataka.gov.in/MOJINI/SHR"
+      },
+      {
+        "title": "Taluk Operator",
+        "sub": "ತಾಲ್ಲೂಕು ಆಪರೇಟರ್",
+        "url": "https://bhoomojini.karnataka.gov.in/MOJINI/TOPR"
+      },
+      {
+        "title": "VCS",
+        "sub": "ಪರಿಶೀಲನಾ ಭೂಮಾಪಕರು (Verification Checking Surveyor)",
+        "url": "https://bhoomojini.karnataka.gov.in/MOJINI/VCS"
+      },
+      {
+        "title": "VSR",
+        "sub": "ಪ್ರಾಥಮಿಕ ಪರಿಶೀಲನಾ ಭೂಮಾಪಕರು (Initial Verification Surveyor)",
+        "url": "https://bhoomojini.karnataka.gov.in/MOJINI/VSR"
+      },
+      {
+        "title": "BPMS (Band Peon)",
+        "sub": "ಬಂದ್ ಪ್ಯೂನ್ ನಿರ್ವಹಣಾ ವ್ಯವಸ್ಥೆ",
+        "url": "https://bhoomojini.karnataka.gov.in/service17"
+      },
+      {
+        "title": "CLS",
+        "sub": "ಮೋಜಿನಿ ದೂರು ದಾಖಲು",
+        "url": "https://bhoomi.karnataka.gov.in/clsmoj"
+      },
+      {
+        "title": "View Survey Documents",
+        "sub": "ಸರ್ವೆ ದಾಖಲೆಗಳನ್ನು ವೀಕ್ಷಿಸಿ",
+        "url": "https://clws.karnataka.gov.in/Service28"
+      },
+      {
+        "title": "Akarband (Surveyor)",
+        "sub": "ಆಕಾರಬಂದ್: ಭೂಮಾಪಕರು",
+        "url": "https://clws.karnataka.gov.in/service14"
+      },
+      {
+        "title": "Akarband (Supervisor)",
+        "sub": "ಆಕಾರಬಂದ್: ಪರ್ಯಾವೇಕ್ಷಕರು",
+        "url": "https://clws.karnataka.gov.in/service18/"
+      },
+      {
+        "title": "Akarband (ADLR)",
+        "sub": "ಆಕಾರಬಂದ್: ಭೂ.ಸ.ನಿ.",
+        "url": "https://clws.karnataka.gov.in/service13"
+      },
+      {
+        "title": "Anubandha 1 (ಅನುಬಂಧ 1)",
+        "sub": "ಅನುಬಂಧ 1",
+        "url": "https://rdservices.karnataka.gov.in/Service79/"
+      },
+      {
+        "title": "Mojini (Service 24)",
+        "sub": "ಮೋಜಿನಿ ಸೇವೆ 24",
+        "url": "https://bhoomojini.karnataka.gov.in/service24/"
+      },
+      {
+        "title": "Docs",
+        "sub": "ಸ್ಕ್ಯಾನ್ ಮಾಡಿದ ದಾಖಲೆಗಳು",
+        "url": "https://landrecords.karnataka.gov.in/Service42"
+      },
+      {
+        "title": "Hissa Mapping",
+        "sub": "ಹಿಸ್ಸಾ ಮ್ಯಾಪಿಂಗ್ (K-GIS, KSRSAC)",
+        "url": "https://kgis.ksrsac.in/HissaMapping/"
+      },
+      {
+        "title": "Renewal",
+        "sub": "ನಕ್ಷೆ ನವೀಕರಣ ಮತ್ತು ಸರ್ಕಾರಿ ಉದ್ದೇಶದ ಅರ್ಜಿ",
+        "url": "https://bhoomojini.karnataka.gov.in/Service1"
+      },
+      {
+        "title": "Sakala Officer Login",
+        "sub": "ಸಕಾಲ ಸೇವೆಗಳ ಅಧಿಕಾರಿ ಲಾಗಿನ್",
+        "url": "http://www.sakala.kar.nic.in/officer/"
+      },
+      {
+        "title": "Update Aadhaar (LS)",
+        "sub": "ಪರವಾನಗಿ ಭೂಮಾಪಕರ ಆಧಾರ್ ತಿದ್ದುಪಡಿ",
+        "url": "https://landrecords.karnataka.gov.in/lsaadharentry"
+      },
+      {
+        "title": "Update Mobile Number (LS)",
+        "sub": "ಪರವಾನಗಿ ಭೂಮಾಪಕರ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ತಿದ್ದುಪಡಿ",
+        "url": "https://landrecords.karnataka.gov.in/Service49"
+      }
+    ]
+  },
+  "Bhoomi": {
+    "enTitle": "Bhoomi Land Records",
+    "knTitle": "ಭೂಮಿ ದಾಖಲೆಗಳು",
+    "items": [
+      {
+        "title": "Bhoomi Online (Main)",
+        "sub": "ಭೂಮಿ ಮುಖ್ಯ ಪೋರ್ಟಲ್",
+        "url": "https://landrecords.karnataka.gov.in/"
+      },
+      {
+        "title": "View RTC & MR (ಪಹಣಿ)",
+        "sub": "ಪಹಣಿ ಮತ್ತು ಮ್ಯುಟೇಷನ್ ವೀಕ್ಷಿಸಿ",
+        "url": "https://landrecords.karnataka.gov.in/Service2/"
+      },
+      {
+        "title": "View RTC Information",
+        "sub": "ಪಹಣಿ ಮಾಹಿತಿ ವೀಕ್ಷಿಸಿ",
+        "url": "https://landrecords.karnataka.gov.in/service53"
+      },
+      {
+        "title": "i-RTC (Signed RTC)",
+        "sub": "ಡಿಜಿಟಲ್ ಸಹಿ ಇರುವ ಪಹಣಿ",
+        "url": "https://landrecords.karnataka.gov.in/Service38"
+      },
+      {
+        "title": "Khatha Extract",
+        "sub": "ಖಾತಾ ಉದ್ಧೃತ ಭಾಗ",
+        "url": "https://landrecords.karnataka.gov.in/Service64/"
+      },
+      {
+        "title": "RCCMS (Revenue Courts)",
+        "sub": "ಕಂದಾಯ ನ್ಯಾಯಾಲಯ ಪ್ರಕರಣಗಳು",
+        "url": "https://rccms.kar.nic.in"
+      },
+      {
+        "title": "Village Maps (ಗ್ರಾಮ ನಕಾಶೆ)",
+        "sub": "ಕರ್ನಾಟಕ ಗ್ರಾಮ ನಕಾಶೆಗಳು",
+        "url": "https://landrecords.karnataka.gov.in/service3/"
+      },
+      {
+        "title": "Bhoomi Maps",
+        "sub": "ಭೂಮಿ ನಕ್ಷೆಗಳು",
+        "url": "https://rdservices.karnataka.gov.in/BhoomiMaps/"
+      },
+      {
+        "title": "Mutation Extract (MR)",
+        "sub": "ಮ್ಯುಟೇಷನ್ ಉದ್ಧೃತ ಭಾಗ",
+        "url": "https://landrecords.karnataka.gov.in/Service11/MR_MutationExtract.aspx"
+      },
+      {
+        "title": "Bhoomi (Service 51)",
+        "sub": "ಭೂಮಿ ಸೇವೆ 51 (rdservices.karnataka.gov.in)",
+        "url": "https://rdservices.karnataka.gov.in/service51"
+      },
+      {
+        "title": "Bhoomi (Service 52)",
+        "sub": "ಭೂಮಿ ಸೇವೆ 52 (rdservices.karnataka.gov.in)",
+        "url": "https://rdservices.karnataka.gov.in/service52"
+      },
+      {
+        "title": "Bhoomi (Service 54)",
+        "sub": "ಭೂಮಿ ಸೇವೆ 54 (rdservices.karnataka.gov.in)",
+        "url": "https://rdservices.karnataka.gov.in/service54"
+      },
+      {
+        "title": "Bhoomi (Service 55)",
+        "sub": "ಭೂಮಿ ಸೇವೆ 55 (rdservices.karnataka.gov.in)",
+        "url": "https://rdservices.karnataka.gov.in/service55"
+      },
+      {
+        "title": "Bhoomi (Service 57)",
+        "sub": "ಭೂಮಿ ಸೇವೆ 57 (rdservices.karnataka.gov.in)",
+        "url": "https://rdservices.karnataka.gov.in/service57"
+      }
+    ]
+  },
+  "Reports": {
+    "enTitle": "Survey & Pendency Reports",
+    "knTitle": "ವರದಿಗಳು ಮತ್ತು ಬಾಕಿ ವಿವರ",
+    "items": [
+      {
+        "title": "RD Services Report (Service 163)",
+        "sub": "ಕಂದಾಯ ಇಲಾಖೆ ಸೇವೆ 163 ವರದಿ (rdservices.karnataka.gov.in)",
+        "url": "https://rdservices.karnataka.gov.in/service163/"
+      },
+      {
+        "title": "Bhoomi DI Dashboard",
+        "sub": "ಭೂಮಿ ಪ್ರಗತಿ ವರದಿಗಳು",
+        "url": "https://www.govtanalytics.karnataka.gov.in/bhoomiDI/"
+      },
+      {
+        "title": "Dispute Cases (Bhoomi)",
+        "sub": "ಭೂಮಿ ತಕರಾರು ಪ್ರಕರಣಗಳು",
+        "url": "https://landrecords.karnataka.gov.in/service22"
+      },
+      {
+        "title": "Dispute Cases (Mojini)",
+        "sub": "ಮೋಜಿನಿ ತಕರಾರು ಪ್ರಕರಣಗಳು",
+        "url": "https://bhoomojini.karnataka.gov.in/service16"
+      },
+      {
+        "title": "Hissa Mapping Report",
+        "sub": "ಕ್ಯಾಡಸ್ಟ್ರಲ್ ವರದಿ",
+        "url": "http://kgis.ksrsac.in/HissaMapping/CadastralReport.aspx"
+      },
+      {
+        "title": "LS / GS Reports",
+        "sub": "ಹಂಚಿಕೆ ಮತ್ತು ಅಪ್‌ಲೋಡ್ ವರದಿಗಳು",
+        "url": "https://bhoomojini.karnataka.gov.in/Mojini/Service2"
+      },
+      {
+        "title": "Mojini Reports (Service 55)",
+        "sub": "ಮೋಜಿನಿ ವರದಿಗಳು, ಸೇವೆ 55",
+        "url": "https://bhoomojini.karnataka.gov.in/service55"
+      },
+      {
+        "title": "Mojini Reports (Service 68)",
+        "sub": "ಮೋಜಿನಿ ವರದಿಗಳು, ಸೇವೆ 68",
+        "url": "https://bhoomojini.karnataka.gov.in/service68"
+      },
+      {
+        "title": "Mojini Pendency",
+        "sub": "ಮೋಜಿನಿ ಬಾಕಿ ವರದಿ",
+        "url": "https://bhoomojini.karnataka.gov.in/Mojini/LSR/Home/PendancyReport"
+      },
+      {
+        "title": "Conversion Request Status",
+        "sub": "ಭೂ ಪರಿವರ್ತನೆ ಅರ್ಜಿ ಸ್ಥಿತಿ",
+        "url": "https://landrecords.karnataka.gov.in/service80"
+      },
+      {
+        "title": "Village-wise Pendency",
+        "sub": "ಗ್ರಾಮವಾರು ಬಾಕಿ (ಭೂಮಿ)",
+        "url": "https://landrecords.karnataka.gov.in/service40"
+      },
+      {
+        "title": "Sakala Pendency Status",
+        "sub": "ಸಕಾಲ ಬಾಕಿ ಅರ್ಜಿಗಳ ವರದಿ",
+        "url": "http://sakala.kar.nic.in/gsckannadareport/gsc_Reports/rpt_dlt_mnt_pency_lst_kan.aspx"
+      }
+    ]
+  },
+  "Sketch/Status": {
+    "enTitle": "Sketch & Application Status",
+    "knTitle": "ನಕ್ಷೆ ಮತ್ತು ಅರ್ಜಿ ಸ್ಥಿತಿ",
+    "items": [
+      {
+        "title": "Application Status",
+        "sub": "ಮೋಜಿನಿ ಅರ್ಜಿ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ",
+        "url": "https://bhoomojini.karnataka.gov.in/service19_temp/report/Applicationdetails"
+      },
+      {
+        "title": "Allotment Status",
+        "sub": "ಅರ್ಜಿ ಹಂಚಿಕೆ ಸ್ಥಿತಿ",
+        "url": "https://bhoomojini.karnataka.gov.in/Service19/report/Allotdetails"
+      },
+      {
+        "title": "View Sketch",
+        "sub": "11E / ಅಲಿನೇಷನ್ / ಪೋಡಿ ನಕ್ಷೆ ವೀಕ್ಷಿಸಿ",
+        "url": "https://bhoomojini.karnataka.gov.in/service18"
+      },
+      {
+        "title": "Nadakacheri Applications",
+        "sub": "ನಾಡಕಛೇರಿ ಅರ್ಜಿಗಳು",
+        "url": "https://nadakacheri.karnataka.gov.in/NKApp/Home/index"
+      },
+      {
+        "title": "Mutation Status",
+        "sub": "ಮ್ಯುಟೇಷನ್ ಸ್ಥಿತಿಗತಿ",
+        "url": "https://landrecords.karnataka.gov.in/Service11/"
+      }
+    ]
+  },
+  "Important Websites": {
+    "enTitle": "Important Websites",
+    "knTitle": "ಪ್ರಮುಖ ವೆಬ್‌ಸೈಟ್‌ಗಳು",
+    "items": [
+      {
+        "title": "Seva Sindhu (ಸೇವಾ ಸಿಂಧು)",
+        "sub": "ಕರ್ನಾಟಕ ಸರ್ಕಾರಿ ಸೇವೆಗಳು",
+        "url": "https://sevasindhu.karnataka.gov.in/Sevasindhu/kannada"
+      },
+      {
+        "title": "Nadakacheri (ನಾಡಕಛೇರಿ)",
+        "sub": "ಅಟಲ್ ಜೀ ಜನಸ್ನೇಹಿ ಕೇಂದ್ರ",
+        "url": "https://nadakacheri.karnataka.gov.in/"
+      },
+      {
+        "title": "Kaveri 2.0 (ಕಾವೇರಿ 2.0)",
+        "sub": "ನೋಂದಣಿ ಮತ್ತು ಮುದ್ರಾಂಕ ಇಲಾಖೆ",
+        "url": "https://kaverionline.karnataka.gov.in/"
+      },
+      {
+        "title": "e-Swathu (ಇ-ಸ್ವತ್ತು)",
+        "sub": "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಆಸ್ತಿ ದಾಖಲೆ",
+        "url": "https://eswathu.karnataka.gov.in/"
+      },
+      {
+        "title": "e-Aasthi (ಇ-ಆಸ್ತಿ)",
+        "sub": "ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆ ಆಸ್ತಿ ದಾಖಲೆ",
+        "url": "https://eaasthi.karnataka.gov.in/"
+      },
+      {
+        "title": "e-Courts",
+        "sub": "ನ್ಯಾಯಾಲಯದ ಪ್ರಕರಣಗಳ ಮಾಹಿತಿ",
+        "url": "https://services.ecourts.gov.in/ecourtindia_v6/"
+      },
+      {
+        "title": "CCMS (Court Cases)",
+        "sub": "ನ್ಯಾಯಾಲಯ ಪ್ರಕರಣಗಳ ನಿರ್ವಹಣೆ (CCMS)",
+        "url": "https://ccms.karnataka.gov.in/CCMS/Login.aspx"
+      },
+      {
+        "title": "KGID",
+        "sub": "ಕರ್ನಾಟಕ ಸರ್ಕಾರಿ ವಿಮಾ ಇಲಾಖೆ",
+        "url": "https://kgid.karnataka.gov.in/"
+      },
+      {
+        "title": "HRMS",
+        "sub": "ನೌಕರರ ಸೇವಾ ಮತ್ತು ವೇತನ ವ್ಯವಸ್ಥೆ (HRMS 2.0)",
+        "url": "https://hrms2.karnataka.gov.in"
+      },
+      {
+        "title": "FRUITS",
+        "sub": "ರೈತರ ನೋಂದಣಿ (FID)",
+        "url": "https://fruits.karnataka.gov.in"
+      },
+      {
+        "title": "iPGRS (ಜನಸ್ಪಂದನ)",
+        "sub": "ಸಾರ್ವಜನಿಕ ಕುಂದುಕೊರತೆ ಅರ್ಜಿ",
+        "url": "https://ipgrs.karnataka.gov.in"
+      },
+      {
+        "title": "Income Tax",
+        "sub": "ಆದಾಯ ತೆರಿಗೆ e-Filing",
+        "url": "https://www.incometax.gov.in/"
+      },
+      {
+        "title": "Aranya (ಅರಣ್ಯ)",
+        "sub": "ಅರಣ್ಯ ಇಲಾಖೆ",
+        "url": "https://aranya.gov.in/"
+      },
+      {
+        "title": "SurveyorAsst Blog",
+        "sub": "ಸರ್ವೆಯರ್ ಅಸಿಸ್ಟೆಂಟ್ ಬ್ಲಾಗ್",
+        "url": "https://surveyorasst.blogspot.com/"
+      }
+    ]
+  }
+}
