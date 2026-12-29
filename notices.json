@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "v2_whats_new",
+      "titleKn": "SurveyorAsst 2.0 ರಲ್ಲಿ ಹೊಸದು",
+      "titleEn": "New in SurveyorAsst 2.0",
+      "bodyKn": "• 16 ಅಳತೆ ಫಾರ್ಮ್ಯಾಟ್‌ಗಳು: ನೋಟೀಸು, ನಕ್ಷೆ, ತಃಖ್ತೆ, ವರದಿ. ಖಾಲಿ ನಮೂನೆ ಅಥವಾ ತುಂಬಿದ PDF.\n• ನಿಮ್ಮ ಸ್ವಂತ ಅಧಿಕೃತ ಪತ್ರ, ಮತ್ತು ಅಕ್ಷರದ ಗಾತ್ರ ಆಯ್ಕೆ.\n• ನಕ್ಷೆ: ಪ್ರತಿ ಬಾಹುವಿನ ಅಳತೆ, ಮೂಲೆ ಬಿಂದುಗಳು.\n• Sura RG: Excel ಫೈಲ್ ಆಗಿ ಉಳಿಸಿ ಅಥವಾ ಹಂಚಿಕೊಳ್ಳಿ.\n• ಹೆಚ್ಚಿನ ವೆಬ್‌ಸೈಟ್‌ಗಳು, ಮತ್ತು ನಿಮಗೆ ಬೇಕಾದ ವಿಳಾಸ ಉಳಿಸಲು \"ನನ್ನ ಲಿಂಕ್‌ಗಳು\".",
+      "bodyEn": "• 16 survey formats: notices, sketches, tables, reports. Blank form or filled PDF.\n• Your own official letter, and a choice of text size.\n• Map: the length of every side, and corner points.\n• Sura RG: save or share as an Excel file.\n• More websites, and My Links for the web addresses you use.",
+      "date": "01-01-2027",
+      "tag": "NEW",
+      "url": ""
+    },
+    {
+      "id": "v2_register",
+      "titleKn": "7 ದಿನದೊಳಗೆ ನೋಂದಾಯಿಸಿ",
+      "titleEn": "Register within 7 days",
+      "bodyKn": "ಆ್ಯಪ್ ಮುಂದುವರಿಸಲು ಕೆಳಗಿನ ಕಿತ್ತಳೆ ಪಟ್ಟಿಯಲ್ಲಿ \"ನೋಂದಾಯಿಸಿ\" ಒತ್ತಿ. ಒಮ್ಮೆ ನೋಂದಾಯಿಸಿದರೆ ಸಾಕು. Mobile ಸಂಖ್ಯೆ ಬೇಕಿಲ್ಲ.",
+      "bodyEn": "To keep using the app, press \"Register\" on the orange line at the bottom. You need to do it only once. No mobile number is needed.",
+      "date": "01-01-2027",
+      "tag": "ALERT",
+      "url": ""
+    },
+    {
+      "id": "v2_drafts",
+      "titleKn": "ನಿಮ್ಮ ಡ್ರಾಫ್ಟ್‌ಗಳು ಫೋನ್‌ನಲ್ಲೇ",
+      "titleEn": "Your drafts stay on your phone",
+      "bodyKn": "ಅವು online ಗೆ ಹೋಗುವುದಿಲ್ಲ. ಯಾವ ವಿವರ online ನಲ್ಲಿ ಉಳಿಯುತ್ತದೆ ಎಂಬುದು ಮೆನು > ಬಗ್ಗೆ, ನಿಯಮಗಳು & ಗೌಪ್ಯತೆ ಯಲ್ಲಿದೆ. ಫಾರ್ಮ್ಯಾಟ್ ಡ್ರಾಫ್ಟ್‌ಗಳ ಬ್ಯಾಕಪ್: ಫಾರ್ಮ್ಯಾಟ್ > ಸೇವ್ ಆದವು.",
+      "bodyEn": "They are not sent online. The menu's About, Terms & Privacy page says what is kept online. Backup of format drafts: Formats > Saved.",
+      "date": "01-01-2027",
+      "tag": "INFO",
+      "url": ""
+    }
+  ]
+}
