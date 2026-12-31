@@ -190,6 +190,11 @@
         "url": "https://rdservices.karnataka.gov.in/BhoomiMaps/"
       },
       {
+        "title": "RD GIS",
+        "sub": "ಕಂದಾಯ ಇಲಾಖೆ GIS ನಕ್ಷೆಗಳು",
+        "url": "https://rdgis.karnataka.gov.in/"
+      },
+      {
         "title": "Mutation Extract (MR)",
         "sub": "ಮ್ಯುಟೇಷನ್ ಉದ್ಧೃತ ಭಾಗ",
         "url": "https://landrecords.karnataka.gov.in/Service11/MR_MutationExtract.aspx"
